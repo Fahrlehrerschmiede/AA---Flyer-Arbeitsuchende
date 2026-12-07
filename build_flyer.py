@@ -86,6 +86,9 @@ ICONS = {
     "medaille": '<circle cx="12" cy="9" r="6"/><path d="M8.6 13.9 7 21.5l5-2.6 5 2.6-1.6-7.6"/><path d="m9.6 9 1.7 1.7 3.2-3.2"/>',
     "sprechblase": '<path d="M3.5 4.5h17v12h-11l-6 4.5z"/>',
     "pin": '<path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/>',
+    # Telefonhörer und Sprechblase mit Hörer (eigene Zeichnung, kein WhatsApp-Markenlogo)
+    "telefon": '<path d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/>',
+    "whatsapp": '<path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.3A9.2 9.2 0 1 0 12 2.8z"/><path transform="translate(6.3 6.3) scale(.48)" stroke-width="3.6" d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/>',
     "schild": '<path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.4 7.5 10 4.4-1.6 7.5-5.4 7.5-10v-6z"/><path d="m8.6 12 2.4 2.4 4.6-4.6"/>',
 }
 
@@ -142,7 +145,7 @@ def leiste(fuss):
 <div class="leiste">
   <div class="cta">{TEXTE['cta']}</div>
   <div class="cta-unter">{TEXTE['cta_unter']}</div>
-  <div class="kontakt">WhatsApp <b>{TEXTE['whatsapp']}</b> <span class="punkt">·</span> Tel. <b>{TEXTE['telefon']}</b></div>
+  <div class="kontakt">{icon('whatsapp', 9.5)} WhatsApp <b>{TEXTE['whatsapp']}</b> <span class="punkt"></span>{icon('telefon', 9)} Tel. <b>{TEXTE['telefon']}</b></div>
   <div class="fuss">{fuss}</div>
   {PFEIL}
   {qr_block()}
@@ -245,7 +248,8 @@ b {{ font-weight: 700; }}
 .cta-unter {{ left: 29pt; top: 26.4pt; font-weight: 300; font-size: 7pt; line-height: 1.4; }}
 .kontakt {{ left: 29pt; top: 39pt; font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
 .kontakt b {{ font-weight: 700; font-size: 8.6pt; }}
-.kontakt .punkt {{ margin: 0 2.2pt; }}
+.kontakt .punkt {{ display: inline-block; width: 9pt; }}
+.kontakt .icon {{ vertical-align: -2pt; margin-right: 1.5pt; }}
 .fuss {{ left: 29pt; top: 56.5pt; font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
 .pfeil {{ left: 229pt; top: 6pt; width: 97pt; height: 35pt; }}
 .qr {{ left: 336pt; top: 7.4pt; width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};

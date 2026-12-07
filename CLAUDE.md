@@ -32,6 +32,7 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 07.12.2026: Vorderseite im Stil des Förder-Flyers 10/2023: „UMSONST.“ groß in Weiß auf Hellblau.
 - 07.12.2026: Rückseite an Vorderseite angeglichen: hellblaue Titelfläche („Steuer.“ weiß),
   Schritte als hellgraue Kästen, Nummernkreise orange/hellblau, schwarze Verbindungslinie weg.
+- 07.12.2026: Symbole vor WhatsApp und Telefon in der Leiste (eigene Strichzeichnungen, kein Markenlogo).
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
