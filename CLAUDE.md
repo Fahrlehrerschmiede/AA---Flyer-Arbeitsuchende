@@ -12,10 +12,9 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - `build_flyer.py`: Texte (`TEXTE`), Farben, Layout (HTML/CSS in pt) → Chromium-PDF.
 - Seite 426 × 426 pt (≈ 150,3 mm) wie die Referenz. **Beschnitt mit der Druckerei klären**
   (148 mm Endformat + 3 mm Beschnitt wären 154 mm).
-- Schrift: zuerst **Proxima Nova** (Hausschrift, nur lokal über Adobe Fonts, **Dateien nie ins Repo** –
-  Lizenz, Repo öffentlich), sonst Poppins (OFL, `assets/fonts`). Arabisch fällt auf DejaVu Sans zurück.
-  Final-PDF in Proxima: HTML auf einem Rechner mit aktivierter Proxima Nova in Edge/Chrome öffnen,
-  Drucken → Als PDF speichern, Ränder keine, Hintergrundgrafiken an.
+- Schrift: **Poppins** (OFL, `assets/fonts`, im PDF eingebettet). Entscheidung 07.12.2026: bleibt Poppins,
+  keine Proxima Nova (nur über Adobe Fonts, Dateien dürften nicht ins öffentliche Repo).
+  Arabisch fällt auf DejaVu Sans zurück.
 - Farben: Dunkel `#231f20`, Hellblau `#a1d9f7`, Logo-Blau `#99def9`, Orange `#f8a363`.
 - `assets/tq-cert.jpg`: TQ-Cert-Siegel, aus der Referenz-PDF entnommen.
 
