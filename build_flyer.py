@@ -187,7 +187,7 @@ def seite_2():
 CSS = f"""
 @page {{ size: 426pt 426pt; margin: 0; }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-html, body {{ font-family: Poppins, 'DejaVu Sans', sans-serif; color: {DUNKEL};
+html, body {{ font-family: 'Proxima Nova', 'proxima-nova', Poppins, 'DejaVu Sans', sans-serif; color: {DUNKEL};
   -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
 .seite {{ position: relative; width: 426pt; height: 426pt; overflow: hidden; background: #fff;
   page-break-after: always; }}
