@@ -37,7 +37,7 @@ TEXTE = {
     "hinweis_1": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur "
                  "für Arbeit, nicht Auf Achse.<br>Unterricht auf Deutsch.",
     # Seite 2
-    "titel_2": "So kommen Sie ans Steuer.",
+    "titel_2": "So kommen Sie ans <em>Steuer.</em>",
     "unter_2": "Berufskraftfahrer/in für LKW oder Bus, mit Führerschein und IHK-Prüfung.",
     "schritte": [
         ("Förder-Check mit uns",
@@ -174,11 +174,10 @@ def seite_2():
     return f"""
 <section class="seite">
   {kopf()}
+  <div class="band band-2"></div>
   <div class="titel-2">{TEXTE['titel_2']}</div>
   <div class="unter-2">{TEXTE['unter_2']}</div>
-  <div class="schritt-linie"></div>
   {schritte}
-  <div class="grau-linie"></div>
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
   {leiste(TEXTE['fuss_2'])}
@@ -218,25 +217,25 @@ b {{ font-weight: 700; }}
 .intro {{ left: 29pt; top: 255pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
 .intro b {{ font-weight: 600; }}
 
-/* Seite 2 */
-.titel-2 {{ left: 29pt; top: 86pt; font-weight: 700; font-size: 16pt; line-height: 1.4; }}
-.unter-2 {{ left: 29pt; top: 112.8pt; font-weight: 300; font-size: 7.6pt; line-height: 1.4; color: {GRAU}; }}
-.schritt-linie {{ left: 43pt; top: 150.2pt; width: 340pt; height: 1pt; background: {DUNKEL}; }}
-.schritt {{ top: 136.6pt; width: 115pt; }}
-.schritt.s1 {{ left: 29pt; }} .schritt.s2 {{ left: 155.7pt; }} .schritt.s3 {{ left: 282.3pt; }}
-.nr {{ width: 28.4pt; height: 28.4pt; border-radius: 50%; background: {DUNKEL}; color: #fff; font-weight: 700;
-  font-size: 9.9pt; display: flex; align-items: center; justify-content: center; }}
-.s1 .nr {{ background: {ORANGE}; color: {DUNKEL}; }}
-.s-titel {{ margin-top: 6.4pt; font-weight: 700; font-size: 8.2pt; line-height: 1.4; white-space: nowrap; }}
-.s-text {{ margin-top: 2.2pt; font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; width: 114pt; }}
-.grau-linie {{ left: 29pt; top: 230.3pt; width: 368pt; height: .7pt; background: #c9c7c7; }}
-.vorteile {{ left: 29pt; top: 240.2pt; width: 368pt; display: grid; grid-template-columns: 193.6pt 175pt;
-  row-gap: 6.7pt; }}
+/* Seite 2 – wie Seite 1: hellblaue Titelfläche, Schritte als graue Kästen, kein Schwarz */
+.band-2 {{ height: 52pt; }}
+.titel-2 {{ left: 29pt; top: 88.5pt; font-weight: 700; font-size: 18pt; line-height: 1.4; }}
+.titel-2 em {{ font-style: normal; color: #fff; }}
+.unter-2 {{ left: 29pt; top: 114pt; font-weight: 400; font-size: 7.6pt; line-height: 1.4; }}
+.schritt {{ top: 147pt; width: 117.3pt; height: 88pt; background: {HELLGRAU}; padding: 9pt 9pt 0 9pt; }}
+.schritt.s1 {{ left: 29pt; }} .schritt.s2 {{ left: 154.3pt; }} .schritt.s3 {{ left: 279.7pt; }}
+.nr {{ width: 20pt; height: 20pt; border-radius: 50%; background: {BLAU}; color: {DUNKEL}; font-weight: 700;
+  font-size: 8.6pt; display: flex; align-items: center; justify-content: center; }}
+.s1 .nr {{ background: {ORANGE}; }}
+.s-titel {{ margin-top: 6pt; font-weight: 700; font-size: 7.8pt; line-height: 1.4; white-space: nowrap; }}
+.s-text {{ margin-top: 1.6pt; font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; }}
+.vorteile {{ left: 29pt; top: 245pt; width: 368pt; display: grid; grid-template-columns: 193.6pt 175pt;
+  row-gap: 5pt; }}
 .vorteil {{ display: flex; gap: 8.6pt; align-items: flex-start; }}
 .vorteil .icon {{ margin-top: 1.6pt; flex: none; }}
 .v-titel {{ font-weight: 600; font-size: 7pt; line-height: 9.5pt; }}
 .v-text {{ font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; }}
-.englisch {{ left: 29pt; top: 308.3pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
+.englisch {{ left: 29pt; top: 314pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
 
 /* Buchungsleiste */
 .leiste {{ left: 0; top: 332.2pt; width: 426pt; height: 93.8pt; background: {HELLGRAU}; color: {DUNKEL}; }}

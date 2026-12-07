@@ -27,6 +27,8 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
   (viel Weiß, hellgraue Flächen, Orange `#f79252` und Sand `#eed597` als Akzente, kein Schwarz).
   Schreibregel aus dessen Korrekturen: „Bus Führerschein“ auseinander und ohne Bindestrich.
 - 07.12.2026: Vorderseite im Stil des Förder-Flyers 10/2023: „UMSONST.“ groß in Weiß auf Hellblau.
+- 07.12.2026: Rückseite an Vorderseite angeglichen: hellblaue Titelfläche („Steuer.“ weiß),
+  Schritte als hellgraue Kästen, Nummernkreise orange/hellblau, schwarze Verbindungslinie weg.
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
