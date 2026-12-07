@@ -34,8 +34,6 @@ TEXTE = {
     "headline_2": "Umsonst.",
     "intro": "<b>Mit Bildungsgutschein</b> vom Jobcenter oder der Agentur für Arbeit.<br>"
              "Inklusive IHK-Prüfung als Berufskraftfahrer/in.",
-    "sprache_titel": "Prüfung auch in Ihrer Sprache.",
-    "sprachen": ["English", "Türkçe", "العربية", "Polski", "Română", "Русский", "Hrvatski"],
     "hinweis_1": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur "
                  "für Arbeit, nicht Auf Achse.<br>Unterricht auf Deutsch.",
     # Seite 2
@@ -151,20 +149,14 @@ def leiste(fuss):
 
 
 def seite_1():
-    sprachen = ' · '.join(f'<span dir="auto">{html.escape(s)}</span>' for s in TEXTE["sprachen"])
     return f"""
 <section class="seite">
   {kopf()}
   <div class="band"></div>
-  <div class="stoerer">{TEXTE['stoerer']}</div>
+  <div class="kicker">{TEXTE['stoerer']}</div>
   <div class="h1">{TEXTE['headline_1']}</div>
   <div class="h0">{TEXTE['headline_2']}</div>
-  <svg class="pinsel" viewBox="0 0 400 10" preserveAspectRatio="none"><path d="M3 6 C 80 3, 200 2.5, 300 3.5 S 380 4, 397 3.2" stroke="{ORANGE}" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M60 7.6 C 160 6.2, 260 5.8, 330 6.4" stroke="{ORANGE}" stroke-width="1.4" fill="none" stroke-linecap="round" opacity=".8"/></svg>
   <div class="intro">{TEXTE['intro']}</div>
-  <div class="orange-linie"></div>
-  <div class="sprache">{icon('globus', 20)}
-    <div><div class="sprache-titel">{TEXTE['sprache_titel']}</div>
-    <div class="sprachen">{sprachen}</div></div></div>
   {leiste(TEXTE['hinweis_1'])}
 </section>"""
 
@@ -216,21 +208,14 @@ b {{ font-weight: 700; }}
 
 /* Seite 1 */
 .band {{ left: 0; top: 85.4pt; width: 426pt; height: 152.4pt; background: {BLAU}; }}
-.stoerer {{ left: 29pt; top: 96pt; background: {DUNKEL}; color: #fff; font-weight: 700; font-size: 11.4pt;
-  line-height: 1; padding: 5.8pt 9pt 5.2pt 7.8pt; text-transform: uppercase; letter-spacing: .01em;
-  transform: rotate(-2.3deg); transform-origin: left bottom; }}
-.h1 {{ left: 28pt; top: 121.8pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
+.kicker {{ left: 29pt; top: 101pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
+  letter-spacing: .1em; }}
+.h1 {{ left: 28pt; top: 117pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.005em; white-space: nowrap; }}
-.h0 {{ left: 25pt; top: 145.3pt; font-weight: 700; font-size: 70pt; line-height: 1.4; text-transform: uppercase;
+.h0 {{ left: 25pt; top: 137pt; font-weight: 700; font-size: 70pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.018em; white-space: nowrap; }}
-.pinsel {{ left: 27pt; top: 219.5pt; width: 345pt; height: 9pt; }}
-.intro {{ left: 29pt; top: 245.4pt; font-size: 10.6pt; line-height: 13.5pt; font-weight: 400; }}
+.intro {{ left: 29pt; top: 266pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
 .intro b {{ font-weight: 600; }}
-.orange-linie {{ left: 29pt; top: 282.3pt; width: 368pt; height: 1.4pt; background: {ORANGE}; }}
-.sprache {{ left: 29pt; top: 293pt; display: flex; gap: 11pt; align-items: flex-start; }}
-.sprache .icon {{ margin-top: 2pt; }}
-.sprache-titel {{ font-weight: 700; font-size: 11.5pt; line-height: 1.4; margin-top: -2pt; }}
-.sprachen {{ font-weight: 300; font-size: 8pt; line-height: 1.4; color: {GRAU}; margin-top: 0.6pt; }}
 
 /* Seite 2 */
 .titel-2 {{ left: 29pt; top: 86pt; font-weight: 700; font-size: 16pt; line-height: 1.4; }}

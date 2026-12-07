@@ -16,6 +16,11 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - Farben: Dunkel `#231f20`, Hellblau `#a1d9f7`, Logo-Blau `#99def9`, Orange `#f8a363`.
 - `assets/tq-cert.jpg`: TQ-Cert-Siegel, aus der Referenz-PDF entnommen.
 
+## Änderungen nach v7.1
+- 07.12.2026 (v8): Seite 1 beruhigt (Rückmeldung: „zu unruhig, zu viel Text“). Schräger Störer
+  → gerade Dachzeile, Pinselstrich weg, Sprachen-Block mit Globus und orange Linie weg
+  (Sprachhinweis steht auf Seite 2). Seite 2 unverändert (gefällt so).
+
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
 - Hinweis „Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter …“ bleibt drin.
