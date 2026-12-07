@@ -15,6 +15,7 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - Schrift Poppins (OFL, `assets/fonts`), Arabisch fällt auf DejaVu Sans zurück.
 - Farben: Dunkel `#231f20`, Hellblau `#a1d9f7`, Logo-Blau `#99def9`, Orange `#f8a363`.
 - `assets/tq-cert.jpg`: TQ-Cert-Siegel, aus der Referenz-PDF entnommen.
+- `assets/bus.png`, `assets/lkw_sattelzug.png`: Fahrzeuge aus den eigenen Flyern (aus CMYK nach RGB gewandelt).
 
 ## Änderungen nach v7.1
 - 07.12.2026 (v8): Seite 1 beruhigt (Rückmeldung: „zu unruhig, zu viel Text“). Schräger Störer
@@ -26,6 +27,9 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
   hinterlegt (Rückmeldung: Schwarz trägt zu stark auf). Vorbild: LKW-/Bus-Flyer A4 von 08/2023
   (viel Weiß, hellgraue Flächen, Orange `#f79252` und Sand `#eed597` als Akzente, kein Schwarz).
   Schreibregel aus dessen Korrekturen: „Bus Führerschein“ auseinander und ohne Bindestrich.
+- 07.12.2026: Vorderseite im Stil des Förder-Flyers 10/2023: „UMSONST.“ groß in Weiß auf Hellblau,
+  Bus und Sattelzug (freigestellt, aus den Auf-Achse-Flyern 08/2023 und 10/2023, `assets/bus.png`,
+  `assets/lkw_sattelzug.png`, ca. 300 ppi in dieser Größe) stehen auf der grauen Leiste.
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).

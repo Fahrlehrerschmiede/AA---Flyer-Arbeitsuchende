@@ -123,6 +123,10 @@ def qr_block():
 # --------------------------------------------------------------------------
 # Bausteine
 # --------------------------------------------------------------------------
+def bild(name):
+    return "data:image/png;base64," + base64.b64encode((ROOT / "assets" / name).read_bytes()).decode()
+
+
 def kopf():
     tq = base64.b64encode((ROOT / "assets/tq-cert.jpg").read_bytes()).decode()
     return f"""
@@ -158,6 +162,8 @@ def seite_1():
   <div class="h1">{TEXTE['headline_1']}</div>
   <div class="h0">{TEXTE['headline_2']}</div>
   <div class="intro">{TEXTE['intro']}</div>
+  <img class="fz bus" src="{bild('bus.png')}" alt="">
+  <img class="fz lkw" src="{bild('lkw_sattelzug.png')}" alt="">
   {leiste(TEXTE['hinweis_1'])}
 </section>"""
 
@@ -207,16 +213,19 @@ b {{ font-weight: 700; }}
 .tq {{ left: 362pt; top: 28pt; width: 35pt; }}
 .kopf-linie {{ left: 29pt; top: 73.8pt; width: 368pt; height: 1.1pt; background: {DUNKEL}; }}
 
-/* Seite 1 */
+/* Seite 1 – Hausstil wie Förder-Flyer 10/2023: hellblaue Fläche, große weiße Schrift, Fahrzeuge */
 .band {{ left: 0; top: 85.4pt; width: 426pt; height: 246.8pt; background: {BLAU}; }}
-.kicker {{ left: 29pt; top: 126pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
+.kicker {{ left: 29pt; top: 96pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: .1em; }}
-.h1 {{ left: 28pt; top: 142pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
+.h1 {{ left: 28pt; top: 110pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.005em; white-space: nowrap; }}
-.h0 {{ left: 25pt; top: 162pt; font-weight: 700; font-size: 70pt; line-height: 1.4; text-transform: uppercase;
-  letter-spacing: -.018em; white-space: nowrap; }}
-.intro {{ left: 29pt; top: 255pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
+.h0 {{ left: 24pt; top: 124pt; font-weight: 700; font-size: 72pt; line-height: 1.4;
+  text-transform: uppercase; letter-spacing: -.02em; white-space: nowrap; color: #fff; }}
+.intro {{ left: 29pt; top: 213pt; font-size: 9.6pt; line-height: 13pt; font-weight: 400; }}
 .intro b {{ font-weight: 600; }}
+.fz {{ position: absolute; }}
+.bus {{ left: -2pt; top: 243pt; height: 90pt; }}
+.lkw {{ left: 204pt; top: 238pt; height: 95pt; }}
 
 /* Seite 2 */
 .titel-2 {{ left: 29pt; top: 86pt; font-weight: 700; font-size: 16pt; line-height: 1.4; }}
