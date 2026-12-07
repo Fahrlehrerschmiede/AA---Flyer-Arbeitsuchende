@@ -1,0 +1,27 @@
+# Flyer Arbeitsuchende (Auf Achse München)
+
+Kontext für Claude Code. Vor Änderungen lesen.
+
+## Herkunft
+v7.1 entstand am 06.12.2026 in einer Claude-Code-Sitzung von Christian; deren Quelldateien
+wurden nie gepusht. Dieses Repo ist ein **Nachbau nach der PDF** (`referenz/…v7_1.pdf`),
+erstellt am 07.12.2026. Layout und Texte entsprechen der Referenz; Icons, Pfeil und
+Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
+
+## Aufbau
+- `build_flyer.py`: Texte (`TEXTE`), Farben, Layout (HTML/CSS in pt) → Chromium-PDF.
+- Seite 426 × 426 pt (≈ 150,3 mm) wie die Referenz. **Beschnitt mit der Druckerei klären**
+  (148 mm Endformat + 3 mm Beschnitt wären 154 mm).
+- Schrift Poppins (OFL, `assets/fonts`), Arabisch fällt auf DejaVu Sans zurück.
+- Farben: Dunkel `#231f20`, Hellblau `#a1d9f7`, Logo-Blau `#99def9`, Orange `#f8a363`.
+- `assets/tq-cert.jpg`: TQ-Cert-Siegel, aus der Referenz-PDF entnommen.
+
+## Regeln
+- Sie-Form (Zielgruppe Arbeitsuchende).
+- Hinweis „Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter …“ bleibt drin.
+- Keine Zahlen, Telefonnummern oder Links erfinden.
+
+## Offen
+- `CALENDLY_URL` (QR-Ziel Förder-Check) fehlt.
+- „Über 90 % bestehen*“: Beleg (Teilnehmer Dez. 2025 – Nov. 2026) vor Druck prüfen.
+- Beschnitt/Endformat mit der Druckerei.
