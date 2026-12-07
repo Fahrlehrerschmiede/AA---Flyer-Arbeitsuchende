@@ -20,6 +20,8 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 07.12.2026 (v8): Seite 1 beruhigt (Rückmeldung: „zu unruhig, zu viel Text“). Schräger Störer
   → gerade Dachzeile, Pinselstrich weg, Sprachen-Block mit Globus und orange Linie weg
   (Sprachhinweis steht auf Seite 2). Seite 2 unverändert (gefällt so).
+- 07.12.2026: Seite 1 nur noch weiß (Kopf) – blau – schwarz (Leiste): blaue Fläche reicht bis zur
+  Leiste, Einleitungstext steht im Blau (Rückmeldung: weiß/blau/weiß/schwarz wirkt komisch).
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).

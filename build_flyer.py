@@ -207,14 +207,14 @@ b {{ font-weight: 700; }}
 .kopf-linie {{ left: 29pt; top: 73.8pt; width: 368pt; height: 1.1pt; background: {DUNKEL}; }}
 
 /* Seite 1 */
-.band {{ left: 0; top: 85.4pt; width: 426pt; height: 152.4pt; background: {BLAU}; }}
-.kicker {{ left: 29pt; top: 101pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
+.band {{ left: 0; top: 85.4pt; width: 426pt; height: 246.8pt; background: {BLAU}; }}
+.kicker {{ left: 29pt; top: 126pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: .1em; }}
-.h1 {{ left: 28pt; top: 117pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
+.h1 {{ left: 28pt; top: 142pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.005em; white-space: nowrap; }}
-.h0 {{ left: 25pt; top: 137pt; font-weight: 700; font-size: 70pt; line-height: 1.4; text-transform: uppercase;
+.h0 {{ left: 25pt; top: 162pt; font-weight: 700; font-size: 70pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.018em; white-space: nowrap; }}
-.intro {{ left: 29pt; top: 266pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
+.intro {{ left: 29pt; top: 255pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
 .intro b {{ font-weight: 600; }}
 
 /* Seite 2 */
