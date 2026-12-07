@@ -22,6 +22,10 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
   (Sprachhinweis steht auf Seite 2). Seite 2 unverändert (gefällt so).
 - 07.12.2026: Seite 1 nur noch weiß (Kopf) – blau – schwarz (Leiste): blaue Fläche reicht bis zur
   Leiste, Einleitungstext steht im Blau (Rückmeldung: weiß/blau/weiß/schwarz wirkt komisch).
+- 07.12.2026: Buchungsleiste auf beiden Seiten hellgrau `#f2f2f2` statt schwarz, „Förder-Check“ orange
+  hinterlegt (Rückmeldung: Schwarz trägt zu stark auf). Vorbild: LKW-/Bus-Flyer A4 von 08/2023
+  (viel Weiß, hellgraue Flächen, Orange `#f79252` und Sand `#eed597` als Akzente, kein Schwarz).
+  Schreibregel aus dessen Korrekturen: „Bus Führerschein“ auseinander und ohne Bindestrich.
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).

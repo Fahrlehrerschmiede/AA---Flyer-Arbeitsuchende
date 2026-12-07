@@ -76,6 +76,7 @@ BLAU = "#a1d9f7"
 LOGOBLAU = "#99def9"
 ORANGE = "#f8a363"
 GRAU = "#4a4647"
+HELLGRAU = "#f2f2f2"  # wie die grauen Flächen im LKW-/Bus-Flyer
 
 # --------------------------------------------------------------------------
 # Icons (eigene, einfache Strichzeichnungen)
@@ -238,15 +239,15 @@ b {{ font-weight: 700; }}
 .englisch {{ left: 29pt; top: 308.3pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
 
 /* Buchungsleiste */
-.leiste {{ left: 0; top: 332.2pt; width: 426pt; height: 93.8pt; background: {DUNKEL}; color: #fff; }}
+.leiste {{ left: 0; top: 332.2pt; width: 426pt; height: 93.8pt; background: {HELLGRAU}; color: {DUNKEL}; }}
 .leiste > * {{ position: absolute; }}
 .cta {{ left: 29pt; top: 7.4pt; font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }}
-.cta em {{ font-style: normal; color: {ORANGE}; }}
+.cta em {{ font-style: normal; background: {ORANGE}; padding: 0 3pt; margin: 0 -1pt; }}
 .cta-unter {{ left: 29pt; top: 26.4pt; font-weight: 300; font-size: 7pt; line-height: 1.4; }}
 .kontakt {{ left: 29pt; top: 39pt; font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
 .kontakt b {{ font-weight: 700; font-size: 8.6pt; }}
 .kontakt .punkt {{ margin: 0 2.2pt; }}
-.fuss {{ left: 29pt; top: 56.5pt; font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #b9b6b6; }}
+.fuss {{ left: 29pt; top: 56.5pt; font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
 .pfeil {{ left: 229pt; top: 6pt; width: 97pt; height: 35pt; }}
 .qr {{ left: 336pt; top: 7.4pt; width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};
   padding: 3.5pt; }}
