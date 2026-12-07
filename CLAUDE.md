@@ -40,6 +40,9 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - **Keine LKW- und Bus-Bilder** (Entscheidung 07.12.2026: generell raus).
 - Hinweis „Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter …“ bleibt drin.
 - Keine Zahlen, Telefonnummern oder Links erfinden.
+- **Text in Blöcken mittig:** oben und unten gleich viel Platz (blaue Flächen, graue Leiste, längster
+  Schritt-Kasten). Nach Text- oder Größenänderungen mit `tools/abstaende_messen.py` prüfen und die
+  `top`-Werte bzw. `leiste(…, dt, dq)` nachziehen.
 
 ## Offen
 - `CALENDLY_URL` (QR-Ziel Förder-Check) fehlt.

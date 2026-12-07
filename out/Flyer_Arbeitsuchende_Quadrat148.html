@@ -32,48 +32,48 @@ b { font-weight: 700; }
 
 /* Seite 1 – Hausstil wie Förder-Flyer 10/2023: hellblaue Fläche, große weiße Schrift. Keine Fahrzeugbilder. */
 .band { left: 0; top: 85.4pt; width: 426pt; height: 230.6pt; background: #a1d9f7; }
-.kicker { left: 29pt; top: 117pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
+.kicker { left: 29pt; top: 121.75pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: .1em; }
-.h1 { left: 28pt; top: 133pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
+.h1 { left: 28pt; top: 137.75pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.005em; white-space: nowrap; }
-.h0 { left: 24pt; top: 149pt; font-weight: 700; font-size: 72pt; line-height: 1.4;
+.h0 { left: 24pt; top: 153.75pt; font-weight: 700; font-size: 72pt; line-height: 1.4;
   text-transform: uppercase; letter-spacing: -.02em; white-space: nowrap; color: #fff; }
-.intro { left: 29pt; top: 245pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }
+.intro { left: 29pt; top: 249.75pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }
 .intro b { font-weight: 600; }
 
 /* Seite 2 – wie Seite 1: hellblaue Titelfläche, Schritte als graue Kästen, kein Schwarz */
 .band-2 { height: 48pt; }
-.titel-2 { left: 29pt; top: 87pt; font-weight: 700; font-size: 18pt; line-height: 1.4; }
+.titel-2 { left: 29pt; top: 90.3pt; font-weight: 700; font-size: 18pt; line-height: 1.4; }
 .titel-2 em { font-style: normal; color: #fff; }
-.unter-2 { left: 29pt; top: 111.5pt; font-weight: 400; font-size: 7.6pt; line-height: 1.4; }
-.schritt { top: 143pt; width: 117.3pt; height: 88pt; background: #f2f2f2; padding: 8pt 9pt 0 9pt; }
+.unter-2 { left: 29pt; top: 114.8pt; font-weight: 400; font-size: 7.6pt; line-height: 1.4; }
+.schritt { top: 143pt; width: 117.3pt; height: 91.6pt; background: #f2f2f2; padding: 9pt 9pt 0 9pt; }
 .schritt.s1 { left: 29pt; } .schritt.s2 { left: 154.3pt; } .schritt.s3 { left: 279.7pt; }
 .nr { width: 20pt; height: 20pt; border-radius: 50%; background: #a1d9f7; color: #231f20; font-weight: 700;
   font-size: 8.6pt; display: flex; align-items: center; justify-content: center; }
 .s1 .nr { background: #f8a363; }
 .s-titel { margin-top: 6pt; font-weight: 700; font-size: 7.8pt; line-height: 1.4; white-space: nowrap; }
 .s-text { margin-top: 1.6pt; font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: #4a4647; }
-.vorteile { left: 29pt; top: 241pt; width: 368pt; display: grid; grid-template-columns: 176pt 192pt;
+.vorteile { left: 29pt; top: 244pt; width: 368pt; display: grid; grid-template-columns: 176pt 192pt;
   row-gap: 5pt; }
 .vorteil { display: flex; gap: 8.6pt; align-items: flex-start; }
 .vorteil .icon { margin-top: 1.6pt; flex: none; }
 .v-titel { font-weight: 600; font-size: 7pt; line-height: 9.5pt; }
 .v-text { font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: #4a4647; }
-.englisch { left: 29pt; top: 293pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: #4a4647; }
+.englisch { left: 29pt; top: 295pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: #4a4647; }
 
 /* Buchungsleiste */
 .leiste { left: 0; top: 316pt; width: 426pt; height: 110pt; background: #f2f2f2; color: #231f20; }
 .leiste > * { position: absolute; }
-.cta { left: 29pt; top: 17pt; font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }
+.cta { left: 29pt; top: calc(17pt + var(--dt)); font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }
 .cta em { font-style: normal; background: #f8a363; padding: 0 3pt; margin: 0 -1pt; }
-.cta-unter { left: 29pt; top: 37pt; font-weight: 300; font-size: 7pt; line-height: 1.4; }
-.kontakt { left: 29pt; top: 50.5pt; font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }
+.cta-unter { left: 29pt; top: calc(37pt + var(--dt)); font-weight: 300; font-size: 7pt; line-height: 1.4; }
+.kontakt { left: 29pt; top: calc(50.5pt + var(--dt)); font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }
 .kontakt b { font-weight: 700; font-size: 8.6pt; }
 .kontakt .punkt { display: inline-block; width: 9pt; }
 .kontakt .icon { vertical-align: -2pt; margin-right: 1.5pt; }
-.fuss { left: 29pt; top: 71pt; font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }
-.pfeil { left: 229pt; top: 16pt; width: 97pt; height: 35pt; }
-.qr { left: 333pt; top: 17pt; width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid #f8a363;
+.fuss { left: 29pt; top: calc(71pt + var(--dt)); font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }
+.pfeil { left: 229pt; top: calc(16pt + var(--dt)); width: 97pt; height: 35pt; }
+.qr { left: 333pt; top: calc(17pt + var(--dq)); width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid #f8a363;
   padding: 3.5pt; }
 .qr-platzhalter { width: 100%; height: 100%; border: 1pt dashed #e6007e; background: #fff0f8; color: #e6007e;
   font-weight: 600; font-size: 5.6pt; line-height: 7.6pt; display: flex; align-items: center;
@@ -92,7 +92,7 @@ b { font-weight: 700; }
   <div class="h0">Umsonst.</div>
   <div class="intro"><b>Mit Bildungsgutschein</b> vom Jobcenter oder der Agentur für Arbeit.<br>Inklusive IHK-Prüfung als Berufskraftfahrer/in.</div>
   
-<div class="leiste">
+<div class="leiste" style="--dt:6pt;--dq:6.3pt">
   <div class="cta">Jetzt <em>Förder-Check</em> buchen.</div>
   <div class="cta-unter">Einfach QR-Code scannen. Online oder bei uns vor Ort.</div>
   <div class="kontakt"><svg class="icon" width="9.5pt" height="9.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.3A9.2 9.2 0 1 0 12 2.8z"/><path transform="translate(6.3 6.3) scale(.48)" stroke-width="3.6" d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/></svg> WhatsApp <b>0162 4105017</b> <span class="punkt"></span><svg class="icon" width="9pt" height="9pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/></svg> Tel. <b>089 69 64 64</b></div>
@@ -114,7 +114,7 @@ b { font-weight: 700; }
   <div class="vorteile"><div class="vorteil"><svg class="icon" width="12.5pt" height="12.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.6 13.9 7 21.5l5-2.6 5 2.6-1.6-7.6"/><path d="m9.6 9 1.7 1.7 3.2-3.2"/></svg><div><div class="v-titel">Über 90 % bestehen*</div><div class="v-text">Führerschein und IHK-Prüfung bei uns.</div></div></div><div class="vorteil"><svg class="icon" width="12.5pt" height="12.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 4.5h17v12h-11l-6 4.5z"/></svg><div><div class="v-titel">Unterricht auf Deutsch</div><div class="v-text">Nur die Prüfungsfragen gibt es auch in Ihrer Sprache.</div></div></div><div class="vorteil"><svg class="icon" width="12.5pt" height="12.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><div class="v-titel">Mitten in München</div><div class="v-text">Stahlgruberring 3, zu Fuß ab U-Bahn Moosfeld.</div></div></div><div class="vorteil"><svg class="icon" width="12.5pt" height="12.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4.5 5.5v6c0 4.6 3.1 8.4 7.5 10 4.4-1.6 7.5-5.4 7.5-10v-6z"/><path d="m8.6 12 2.4 2.4 4.6-4.6"/></svg><div><div class="v-titel">Zugelassen für den Bildungsgutschein</div><div class="v-text">Geprüfter Bildungsträger. Über 1.000 Fahrer pro Jahr.</div></div></div></div>
   <div class="englisch">Truck or bus licence for free for jobseekers with an education voucher. Book your funding check.</div>
   
-<div class="leiste">
+<div class="leiste" style="--dt:2.6pt;--dq:6.3pt">
   <div class="cta">Jetzt <em>Förder-Check</em> buchen.</div>
   <div class="cta-unter">Einfach QR-Code scannen. Online oder bei uns vor Ort.</div>
   <div class="kontakt"><svg class="icon" width="9.5pt" height="9.5pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.3A9.2 9.2 0 1 0 12 2.8z"/><path transform="translate(6.3 6.3) scale(.48)" stroke-width="3.6" d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/></svg> WhatsApp <b>0162 4105017</b> <span class="punkt"></span><svg class="icon" width="9pt" height="9pt" viewBox="0 0 24 24" fill="none" stroke="#231f20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.2 3.5H5.6A1.6 1.6 0 0 0 4 5.2c.3 8 6.8 14.5 14.8 14.8a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.3-.8a1 1 0 0 0-1 .3l-1.4 1.5a12 12 0 0 1-5.8-5.8l1.5-1.4a1 1 0 0 0 .3-1l-.8-3.3a1 1 0 0 0-1-.8z"/></svg> Tel. <b>089 69 64 64</b></div>

@@ -140,9 +140,11 @@ PFEIL = (f'<svg class="pfeil" viewBox="0 0 97 35" fill="none" stroke="{ORANGE}" 
          f'<path d="M79 29.5 L93 29.5 L91 16"/></svg>')
 
 
-def leiste(fuss):
+def leiste(fuss, dt, dq):
+    # dt/dq: Versatz von Text bzw. QR-Code, damit beide oben und unten gleich viel Luft haben
+    # (gemessen an der Druckfarbe; Seite 1 hat eine Fußzeile weniger als Seite 2).
     return f"""
-<div class="leiste">
+<div class="leiste" style="--dt:{dt}pt;--dq:{dq}pt">
   <div class="cta">{TEXTE['cta']}</div>
   <div class="cta-unter">{TEXTE['cta_unter']}</div>
   <div class="kontakt">{icon('whatsapp', 9.5)} WhatsApp <b>{TEXTE['whatsapp']}</b> <span class="punkt"></span>{icon('telefon', 9)} Tel. <b>{TEXTE['telefon']}</b></div>
@@ -161,7 +163,7 @@ def seite_1():
   <div class="h1">{TEXTE['headline_1']}</div>
   <div class="h0">{TEXTE['headline_2']}</div>
   <div class="intro">{TEXTE['intro']}</div>
-  {leiste(TEXTE['hinweis_1'])}
+  {leiste(TEXTE['hinweis_1'], 6, 6.3)}
 </section>"""
 
 
@@ -183,7 +185,7 @@ def seite_2():
   {schritte}
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
-  {leiste(TEXTE['fuss_2'])}
+  {leiste(TEXTE['fuss_2'], 2.6, 6.3)}
 </section>"""
 
 
@@ -211,48 +213,48 @@ b {{ font-weight: 700; }}
 
 /* Seite 1 – Hausstil wie Förder-Flyer 10/2023: hellblaue Fläche, große weiße Schrift. Keine Fahrzeugbilder. */
 .band {{ left: 0; top: 85.4pt; width: 426pt; height: 230.6pt; background: {BLAU}; }}
-.kicker {{ left: 29pt; top: 117pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
+.kicker {{ left: 29pt; top: 121.75pt; font-weight: 700; font-size: 9pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: .1em; }}
-.h1 {{ left: 28pt; top: 133pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
+.h1 {{ left: 28pt; top: 137.75pt; font-weight: 700; font-size: 26pt; line-height: 1.4; text-transform: uppercase;
   letter-spacing: -.005em; white-space: nowrap; }}
-.h0 {{ left: 24pt; top: 149pt; font-weight: 700; font-size: 72pt; line-height: 1.4;
+.h0 {{ left: 24pt; top: 153.75pt; font-weight: 700; font-size: 72pt; line-height: 1.4;
   text-transform: uppercase; letter-spacing: -.02em; white-space: nowrap; color: #fff; }}
-.intro {{ left: 29pt; top: 245pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
+.intro {{ left: 29pt; top: 249.75pt; font-size: 11pt; line-height: 15.5pt; font-weight: 400; }}
 .intro b {{ font-weight: 600; }}
 
 /* Seite 2 – wie Seite 1: hellblaue Titelfläche, Schritte als graue Kästen, kein Schwarz */
 .band-2 {{ height: 48pt; }}
-.titel-2 {{ left: 29pt; top: 87pt; font-weight: 700; font-size: 18pt; line-height: 1.4; }}
+.titel-2 {{ left: 29pt; top: 90.3pt; font-weight: 700; font-size: 18pt; line-height: 1.4; }}
 .titel-2 em {{ font-style: normal; color: #fff; }}
-.unter-2 {{ left: 29pt; top: 111.5pt; font-weight: 400; font-size: 7.6pt; line-height: 1.4; }}
-.schritt {{ top: 143pt; width: 117.3pt; height: 88pt; background: {HELLGRAU}; padding: 8pt 9pt 0 9pt; }}
+.unter-2 {{ left: 29pt; top: 114.8pt; font-weight: 400; font-size: 7.6pt; line-height: 1.4; }}
+.schritt {{ top: 143pt; width: 117.3pt; height: 91.6pt; background: {HELLGRAU}; padding: 9pt 9pt 0 9pt; }}
 .schritt.s1 {{ left: 29pt; }} .schritt.s2 {{ left: 154.3pt; }} .schritt.s3 {{ left: 279.7pt; }}
 .nr {{ width: 20pt; height: 20pt; border-radius: 50%; background: {BLAU}; color: {DUNKEL}; font-weight: 700;
   font-size: 8.6pt; display: flex; align-items: center; justify-content: center; }}
 .s1 .nr {{ background: {ORANGE}; }}
 .s-titel {{ margin-top: 6pt; font-weight: 700; font-size: 7.8pt; line-height: 1.4; white-space: nowrap; }}
 .s-text {{ margin-top: 1.6pt; font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; }}
-.vorteile {{ left: 29pt; top: 241pt; width: 368pt; display: grid; grid-template-columns: 176pt 192pt;
+.vorteile {{ left: 29pt; top: 244pt; width: 368pt; display: grid; grid-template-columns: 176pt 192pt;
   row-gap: 5pt; }}
 .vorteil {{ display: flex; gap: 8.6pt; align-items: flex-start; }}
 .vorteil .icon {{ margin-top: 1.6pt; flex: none; }}
 .v-titel {{ font-weight: 600; font-size: 7pt; line-height: 9.5pt; }}
 .v-text {{ font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; }}
-.englisch {{ left: 29pt; top: 293pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
+.englisch {{ left: 29pt; top: 295pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
 
 /* Buchungsleiste */
 .leiste {{ left: 0; top: 316pt; width: 426pt; height: 110pt; background: {HELLGRAU}; color: {DUNKEL}; }}
 .leiste > * {{ position: absolute; }}
-.cta {{ left: 29pt; top: 17pt; font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }}
+.cta {{ left: 29pt; top: calc(17pt + var(--dt)); font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }}
 .cta em {{ font-style: normal; background: {ORANGE}; padding: 0 3pt; margin: 0 -1pt; }}
-.cta-unter {{ left: 29pt; top: 37pt; font-weight: 300; font-size: 7pt; line-height: 1.4; }}
-.kontakt {{ left: 29pt; top: 50.5pt; font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
+.cta-unter {{ left: 29pt; top: calc(37pt + var(--dt)); font-weight: 300; font-size: 7pt; line-height: 1.4; }}
+.kontakt {{ left: 29pt; top: calc(50.5pt + var(--dt)); font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
 .kontakt b {{ font-weight: 700; font-size: 8.6pt; }}
 .kontakt .punkt {{ display: inline-block; width: 9pt; }}
 .kontakt .icon {{ vertical-align: -2pt; margin-right: 1.5pt; }}
-.fuss {{ left: 29pt; top: 71pt; font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
-.pfeil {{ left: 229pt; top: 16pt; width: 97pt; height: 35pt; }}
-.qr {{ left: 333pt; top: 17pt; width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};
+.fuss {{ left: 29pt; top: calc(71pt + var(--dt)); font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
+.pfeil {{ left: 229pt; top: calc(16pt + var(--dt)); width: 97pt; height: 35pt; }}
+.qr {{ left: 333pt; top: calc(17pt + var(--dq)); width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};
   padding: 3.5pt; }}
 .qr-platzhalter {{ width: 100%; height: 100%; border: 1pt dashed #e6007e; background: #fff0f8; color: #e6007e;
   font-weight: 600; font-size: 5.6pt; line-height: 7.6pt; display: flex; align-items: center;
