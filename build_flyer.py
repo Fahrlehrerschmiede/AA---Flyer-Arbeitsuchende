@@ -35,7 +35,7 @@ TEXTE = {
     "intro": "<b>Mit Bildungsgutschein</b> vom Jobcenter oder der Agentur für Arbeit.<br>"
              "Inklusive IHK-Prüfung als Berufskraftfahrer/in.",
     "hinweis_1": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur "
-                 "für Arbeit, nicht Auf Achse.<br>Unterricht auf Deutsch.",
+                 "für Arbeit, nicht Auf Achse.",
     # Seite 2
     "titel_2": "So kommen Sie ans <em>Steuer.</em>",
     "unter_2": "Berufskraftfahrer/in für LKW oder Bus, mit Führerschein und IHK-Prüfung.",
@@ -58,7 +58,9 @@ TEXTE = {
     ],
     "englisch": "Truck or bus licence for free for jobseekers with an education voucher. "
                 "Book your funding check.",
-    "fuss_2": "Auf Achse GmbH · Stahlgruberring 3 · 81829 München<br>"
+    "fuss_2": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur für Arbeit, "
+              "nicht Auf Achse.<br>"
+              "Auf Achse GmbH · Stahlgruberring 3 · 81829 München<br>"
               "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de<br>"
               "* Unsere Teilnehmer LKW und Bus, Dezember 2025 bis November 2026.",
     # Buchungsleiste (beide Seiten)
@@ -140,14 +142,25 @@ PFEIL = (f'<svg class="pfeil" viewBox="0 0 97 35" fill="none" stroke="{ORANGE}" 
          f'<path d="M79 29.5 L93 29.5 L91 16"/></svg>')
 
 
-def leiste(fuss, dt, dq):
+def leiste(fuss, dt, dq, voll=True):
+    # Vorderseite schlank (voll=False): nur Aufruf, WhatsApp, QR-Code und Kostenhinweis.
+    # Rückseite vollständig: zusätzlich Unterzeile, Telefon, Pfeil, Impressum.
     # dt/dq: Versatz von Text bzw. QR-Code, damit beide oben und unten gleich viel Luft haben
-    # (gemessen an der Druckfarbe; Seite 1 hat eine Fußzeile weniger als Seite 2).
+    # (gemessen an der Druckfarbe mit tools/abstaende_messen.py).
+    whatsapp = f"{icon('whatsapp', 9.5)} WhatsApp <b>{TEXTE['whatsapp']}</b>"
+    if not voll:
+        return f"""
+<div class="leiste schlank" style="--dt:{dt}pt;--dq:{dq}pt">
+  <div class="cta">{TEXTE['cta']}</div>
+  <div class="kontakt">{whatsapp}</div>
+  <div class="fuss">{fuss}</div>
+  {qr_block()}
+</div>"""
     return f"""
 <div class="leiste" style="--dt:{dt}pt;--dq:{dq}pt">
   <div class="cta">{TEXTE['cta']}</div>
   <div class="cta-unter">{TEXTE['cta_unter']}</div>
-  <div class="kontakt">{icon('whatsapp', 9.5)} WhatsApp <b>{TEXTE['whatsapp']}</b> <span class="punkt"></span>{icon('telefon', 9)} Tel. <b>{TEXTE['telefon']}</b></div>
+  <div class="kontakt">{whatsapp} <span class="punkt"></span>{icon('telefon', 9)} Tel. <b>{TEXTE['telefon']}</b></div>
   <div class="fuss">{fuss}</div>
   {PFEIL}
   {qr_block()}
@@ -163,7 +176,7 @@ def seite_1():
   <div class="h1">{TEXTE['headline_1']}</div>
   <div class="h0">{TEXTE['headline_2']}</div>
   <div class="intro">{TEXTE['intro']}</div>
-  {leiste(TEXTE['hinweis_1'], 6, 6.3)}
+  {leiste(TEXTE['hinweis_1'], 14.25, 6.3, voll=False)}
 </section>"""
 
 
@@ -185,7 +198,7 @@ def seite_2():
   {schritte}
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
-  {leiste(TEXTE['fuss_2'], 2.6, 6.3)}
+  {leiste(TEXTE['fuss_2'], -0.1, 6.3)}
 </section>"""
 
 
@@ -256,6 +269,11 @@ b {{ font-weight: 700; }}
 .pfeil {{ left: 229pt; top: calc(16pt + var(--dt)); width: 97pt; height: 35pt; }}
 .qr {{ left: 333pt; top: calc(17pt + var(--dq)); width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};
   padding: 3.5pt; }}
+.leiste.schlank .cta {{ font-size: 15pt; }}
+.leiste.schlank .kontakt {{ top: calc(41pt + var(--dt)); font-size: 8pt; }}
+.leiste.schlank .kontakt b {{ font-size: 10.5pt; }}
+.leiste.schlank .kontakt .icon {{ width: 11pt; height: 11pt; vertical-align: -2.4pt; }}
+.leiste.schlank .fuss {{ top: calc(60pt + var(--dt)); font-size: 5.4pt; }}
 .qr-platzhalter {{ width: 100%; height: 100%; border: 1pt dashed #e6007e; background: #fff0f8; color: #e6007e;
   font-weight: 600; font-size: 5.6pt; line-height: 7.6pt; display: flex; align-items: center;
   justify-content: center; text-align: center; }}

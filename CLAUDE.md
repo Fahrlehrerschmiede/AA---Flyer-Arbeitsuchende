@@ -34,6 +34,9 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 07.12.2026: Symbole vor WhatsApp und Telefon in der Leiste (eigene Strichzeichnungen, kein Markenlogo).
 - 07.12.2026: Graue Leiste höher (110 pt statt 94 pt) mit mehr Innenabstand (Rückmeldung: gequetscht);
   Inhalte darüber auf beiden Seiten etwas kompakter, Vorteile auf Seite 2 jetzt einzeilig.
+- 08.12.2026: Leiste mit Rollenverteilung: Vorderseite schlank (Aufruf größer, WhatsApp, QR-Code,
+  Kostenhinweis), Rückseite vollständig (zusätzlich Unterzeile, Telefon, Pfeil, Kostenhinweis, Impressum,
+  Fußnote). QR-Code bleibt auf beiden Seiten, weil in der Auslage jede Seite oben liegen kann.
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
