@@ -49,7 +49,8 @@ TEXTE = {
          "Führerschein und IHK-Prüfung bei Auf Achse in München."),
     ],
     "vorteile": [  # (Icon, Titel, Text) – Reihenfolge: links oben, rechts oben, links unten, rechts unten
-        ("medaille", "Über 90 % bestehen*", "Führerschein und IHK-Prüfung bei uns."),
+        ("medaille", "Über 90 % bestehen <span class=\"quelle\">12/2025 – 11/2026</span>",
+         "Führerschein und IHK-Prüfung bei uns."),
         ("sprechblase", "Unterricht auf Deutsch",
          "Nur die Prüfungsfragen gibt es auch in Ihrer Sprache."),
         ("pin", "Mitten in München", "Stahlgruberring 3, zu Fuß ab U-Bahn Moosfeld."),
@@ -61,8 +62,7 @@ TEXTE = {
     "fuss_2": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur für Arbeit, "
               "nicht Auf Achse.<br>"
               "Auf Achse GmbH · Stahlgruberring 3 · 81829 München<br>"
-              "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de<br>"
-              "* Unsere Teilnehmer LKW und Bus, Dezember 2025 bis November 2026.",
+              "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de",
     # Buchungsleiste (beide Seiten)
     "cta": "Jetzt <em>Förder-Check</em> buchen.",
     "cta_unter": "Einfach QR-Code scannen. Online oder bei uns vor Ort.",
@@ -198,7 +198,7 @@ def seite_2():
   {schritte}
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
-  {leiste(TEXTE['fuss_2'], -0.1, 6.3)}
+  {leiste(TEXTE['fuss_2'], 2.35, 6.3)}
 </section>"""
 
 
@@ -253,6 +253,7 @@ b {{ font-weight: 700; }}
 .vorteil .icon {{ margin-top: 1.6pt; flex: none; }}
 .v-titel {{ font-weight: 600; font-size: 7pt; line-height: 9.5pt; }}
 .v-text {{ font-weight: 300; font-size: 6.5pt; line-height: 9pt; color: {GRAU}; }}
+.v-titel .quelle {{ font-weight: 400; font-size: 5.6pt; color: #6f6d6d; margin-left: 3pt; }}
 .englisch {{ left: 29pt; top: 295pt; font-weight: 300; font-size: 6.4pt; line-height: 1.4; color: {GRAU}; }}
 
 /* Buchungsleiste */

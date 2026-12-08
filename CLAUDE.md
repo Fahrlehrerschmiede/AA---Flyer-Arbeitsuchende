@@ -37,6 +37,8 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 08.12.2026: Leiste mit Rollenverteilung: Vorderseite schlank (Aufruf größer, WhatsApp, QR-Code,
   Kostenhinweis), Rückseite vollständig (zusätzlich Unterzeile, Telefon, Pfeil, Kostenhinweis, Impressum,
   Fußnote). QR-Code bleibt auf beiden Seiten, weil in der Auslage jede Seite oben liegen kann.
+- 08.12.2026: Sternchen bei „Über 90 % bestehen“ entfernt; Zeitraum „12/2025 – 11/2026“ steht klein direkt
+  neben der Überschrift, Fußnote im Kleingedruckten entfällt (Rückmeldung: Sternchen geht unter).
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
@@ -49,5 +51,5 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 
 ## Offen
 - `CALENDLY_URL` (QR-Ziel Förder-Check) fehlt.
-- „Über 90 % bestehen*“: Beleg (Teilnehmer Dez. 2025 – Nov. 2026) vor Druck prüfen.
+- „Über 90 % bestehen“ (12/2025 – 11/2026): Beleg vor Druck prüfen.
 - Beschnitt/Endformat mit der Druckerei.
