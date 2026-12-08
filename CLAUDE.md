@@ -35,11 +35,9 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 07.12.2026: Graue Leiste höher (110 pt statt 94 pt) mit mehr Innenabstand (Rückmeldung: gequetscht);
   Inhalte darüber auf beiden Seiten etwas kompakter, Vorteile auf Seite 2 jetzt einzeilig.
 - 08.12.2026: Leiste mit Rollenverteilung: Vorderseite schlank (Aufruf größer, WhatsApp, QR-Code,
-  Kostenhinweis), Rückseite vollständig (zusätzlich Telefon, Pfeil, Kostenhinweis, Impressum,
-  Fußnote). QR-Code bleibt auf beiden Seiten, weil in der Auslage jede Seite oben liegen kann.
-- 08.12.2026: Sternchen bei „Über 90 % bestehen“ entfernt. Die Grundlage steht ohne Sternchen ganz klein als
-  letzte Zeile im Kleingedruckten der Rückseite („Über 90 % bestehen: unsere Teilnehmer LKW und Bus,
-  Dezember 2025 bis November 2026.“). Datumsspanne oder „Stand …“ an der Überschrift wurde verworfen.
+  Kostenhinweis), Rückseite vollständig (zusätzlich Telefon, Pfeil, Kostenhinweis, Impressum). QR-Code bleibt auf beiden Seiten, weil in der Auslage jede Seite oben liegen kann.
+- 08.12.2026: „Über 90 % bestehen“ ohne Sternchen und ohne Quellenzeile auf dem Flyer (Rückmeldung: Fußnote,
+  Datumsspanne, „Stand …“ und Zeile im Kleingedruckten passen alle nicht). Beleg wird intern vorgehalten.
 - 08.12.2026: Leiste Rückseite entlastet (Rückmeldung: wieder gequetscht): Unterzeile „Einfach QR-Code
   scannen …“ entfällt (steht sinngemäß in Schritt 1), Adresse und Web/Mail in einer Zeile.
 
@@ -54,5 +52,6 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 
 ## Offen
 - `CALENDLY_URL` (QR-Ziel Förder-Check) fehlt.
-- „Über 90 % bestehen“ (Teilnehmer LKW und Bus, 12/2025 – 11/2026): Beleg vor Druck prüfen.
+- „Über 90 % bestehen“: Beleg (Teilnehmer LKW und Bus, 12/2025 – 11/2026) vor Druck prüfen und
+  griffbereit halten – steht nicht mehr auf dem Flyer.
 - Beschnitt/Endformat mit der Druckerei.

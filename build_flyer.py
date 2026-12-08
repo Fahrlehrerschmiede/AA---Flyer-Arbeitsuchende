@@ -62,8 +62,7 @@ TEXTE = {
     "fuss_2": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur für Arbeit, "
               "nicht Auf Achse.<br>"
               "Auf Achse GmbH · Stahlgruberring 3 · 81829 München · "
-              "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de<br>"
-              "Über 90 % bestehen: unsere Teilnehmer LKW und Bus, Dezember 2025 bis November 2026.",
+              "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de",
     # Buchungsleiste (beide Seiten)
     "cta": "Jetzt <em>Förder-Check</em> buchen.",
     "whatsapp": "0162 4105017",
@@ -197,7 +196,7 @@ def seite_2():
   {schritte}
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
-  {leiste(TEXTE['fuss_2'], 8.75, 6.3)}
+  {leiste(TEXTE['fuss_2'], 11, 6.3)}
 </section>"""
 
 
