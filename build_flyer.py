@@ -49,7 +49,7 @@ TEXTE = {
          "Führerschein und IHK-Prüfung bei Auf Achse in München."),
     ],
     "vorteile": [  # (Icon, Titel, Text) – Reihenfolge: links oben, rechts oben, links unten, rechts unten
-        ("medaille", "Über 90 % bestehen <span class=\"quelle\">12/2025 – 11/2026</span>",
+        ("medaille", "Über 90 % bestehen <span class=\"quelle\">Stand November 2026</span>",
          "Führerschein und IHK-Prüfung bei uns."),
         ("sprechblase", "Unterricht auf Deutsch",
          "Nur die Prüfungsfragen gibt es auch in Ihrer Sprache."),
