@@ -61,12 +61,11 @@ TEXTE = {
                 "Book your funding check.",
     "fuss_2": "Ob die Kosten übernommen werden, entscheidet Ihr Jobcenter oder die Agentur für Arbeit, "
               "nicht Auf Achse.<br>"
-              "Auf Achse GmbH · Stahlgruberring 3 · 81829 München<br>"
+              "Auf Achse GmbH · Stahlgruberring 3 · 81829 München · "
               "berufskraftfahrer-muenchen.de · info@auf-achse-muenchen.de<br>"
               "Über 90 % bestehen: unsere Teilnehmer LKW und Bus, Dezember 2025 bis November 2026.",
     # Buchungsleiste (beide Seiten)
     "cta": "Jetzt <em>Förder-Check</em> buchen.",
-    "cta_unter": "Einfach QR-Code scannen. Online oder bei uns vor Ort.",
     "whatsapp": "0162 4105017",
     "telefon": "089 69 64 64",
 }
@@ -160,7 +159,6 @@ def leiste(fuss, dt, dq, voll=True):
     return f"""
 <div class="leiste" style="--dt:{dt}pt;--dq:{dq}pt">
   <div class="cta">{TEXTE['cta']}</div>
-  <div class="cta-unter">{TEXTE['cta_unter']}</div>
   <div class="kontakt">{whatsapp} <span class="punkt"></span>{icon('telefon', 9)} Tel. <b>{TEXTE['telefon']}</b></div>
   <div class="fuss">{fuss}</div>
   {PFEIL}
@@ -199,7 +197,7 @@ def seite_2():
   {schritte}
   <div class="vorteile">{vorteile}</div>
   <div class="englisch">{TEXTE['englisch']}</div>
-  {leiste(TEXTE['fuss_2'], -0.1, 6.3)}
+  {leiste(TEXTE['fuss_2'], 8.75, 6.3)}
 </section>"""
 
 
@@ -261,12 +259,11 @@ b {{ font-weight: 700; }}
 .leiste > * {{ position: absolute; }}
 .cta {{ left: 29pt; top: calc(17pt + var(--dt)); font-weight: 700; font-size: 13pt; line-height: 1.4; white-space: nowrap; }}
 .cta em {{ font-style: normal; background: {ORANGE}; padding: 0 3pt; margin: 0 -1pt; }}
-.cta-unter {{ left: 29pt; top: calc(37pt + var(--dt)); font-weight: 300; font-size: 7pt; line-height: 1.4; }}
-.kontakt {{ left: 29pt; top: calc(50.5pt + var(--dt)); font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
+.kontakt {{ left: 29pt; top: calc(39.5pt + var(--dt)); font-weight: 400; font-size: 7pt; line-height: 1.4; white-space: nowrap; }}
 .kontakt b {{ font-weight: 700; font-size: 8.6pt; }}
 .kontakt .punkt {{ display: inline-block; width: 9pt; }}
 .kontakt .icon {{ vertical-align: -2pt; margin-right: 1.5pt; }}
-.fuss {{ left: 29pt; top: calc(71pt + var(--dt)); font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
+.fuss {{ left: 29pt; top: calc(59pt + var(--dt)); font-weight: 300; font-size: 4.8pt; line-height: 6pt; color: #6f6d6d; }}
 .pfeil {{ left: 229pt; top: calc(16pt + var(--dt)); width: 97pt; height: 35pt; }}
 .qr {{ left: 333pt; top: calc(17pt + var(--dq)); width: 63.6pt; height: 63.8pt; background: #fff; border: 3.2pt solid {ORANGE};
   padding: 3.5pt; }}

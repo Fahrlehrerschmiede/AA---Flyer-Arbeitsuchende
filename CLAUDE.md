@@ -35,11 +35,13 @@ Pinselstrich sind nachgezeichnet. Bei Abweichungen gilt die Referenz-PDF.
 - 07.12.2026: Graue Leiste höher (110 pt statt 94 pt) mit mehr Innenabstand (Rückmeldung: gequetscht);
   Inhalte darüber auf beiden Seiten etwas kompakter, Vorteile auf Seite 2 jetzt einzeilig.
 - 08.12.2026: Leiste mit Rollenverteilung: Vorderseite schlank (Aufruf größer, WhatsApp, QR-Code,
-  Kostenhinweis), Rückseite vollständig (zusätzlich Unterzeile, Telefon, Pfeil, Kostenhinweis, Impressum,
+  Kostenhinweis), Rückseite vollständig (zusätzlich Telefon, Pfeil, Kostenhinweis, Impressum,
   Fußnote). QR-Code bleibt auf beiden Seiten, weil in der Auslage jede Seite oben liegen kann.
 - 08.12.2026: Sternchen bei „Über 90 % bestehen“ entfernt. Die Grundlage steht ohne Sternchen ganz klein als
   letzte Zeile im Kleingedruckten der Rückseite („Über 90 % bestehen: unsere Teilnehmer LKW und Bus,
   Dezember 2025 bis November 2026.“). Datumsspanne oder „Stand …“ an der Überschrift wurde verworfen.
+- 08.12.2026: Leiste Rückseite entlastet (Rückmeldung: wieder gequetscht): Unterzeile „Einfach QR-Code
+  scannen …“ entfällt (steht sinngemäß in Schritt 1), Adresse und Web/Mail in einer Zeile.
 
 ## Regeln
 - Sie-Form (Zielgruppe Arbeitsuchende).
